@@ -1,25 +1,24 @@
-<div align="center">
-</div>
-
 <table width="100%">
   <tr>
     <td width="70%" valign="top">
       <h1 align="left">Hi there, I'm Vandana Sharma 👋</h1>
       <p align="left">
-        <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=1000&color=00BFFF&width=500&lines=ECE+Student+at+NIT+Manipur;Software+Developer;Java+%7C+Backend+%7C+Full-Stack;AI+%26+RAG+Application+Developer;Open-Source+Contributor+%40+GSSOC'25" alt="Typing SVG" /></a>
+        <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=1000&color=00BFFF&width=500&lines=ECE+Student+at+NIT+Manipur;Software+Developer;Java+%7C+Backend+%7C+Full-Stack;AI+%26+RAG+Application+Developer;Open-Source+Contributor+%40+GSSoC'25" alt="Typing SVG" /></a>
       </p>
       <p align="left">
         Final-year Electronics and Communication Engineering student at NIT Manipur with a strong interest in Software Engineering and Backend Development. I enjoy solving DSA problems and building applications using Java, Python, JavaScript, databases, and modern web technologies.
       </p>
-      - 🔭 Exploring <strong>Backend Development, Java, and AI-powered applications</strong>.
-      <br>- 🌱 Currently strengthening my knowledge of <strong>System Design, DBMS, SQL, and Cloud Technologies</strong>.
-      <br>- 💻 Interested in building <strong>scalable applications, REST APIs, and reliable backend systems</strong>.
-      <br>- 🌟 Open-Source Contributor at <strong>GirlScript Summer of Code (GSSOC'25)</strong>.
-      <br>- 🏆 <strong>2nd Rank</strong> at Ten Days of Code (Java) — GNU/Linux Users' Group, NIT Durgapur.
-      <br>- 🥉 <strong>3rd Rank</strong> at Ai-Thon Global Coding Conquest — BITS Pilani.
-      <br>- 🏅 Participated in ReGen Hackathon 2025, Adobe India Hackathon, NITS Hacks 8.0 & KodeKalesh.
-      <br>- 📫 Reach me at <strong>23105021.ece@nitmanipur.ac.in</strong>.
-      <br>- ⚡ Solved <strong>518+ LeetCode problems</strong> (Contest Rating: 1,544 · Top 33.12% · 100 Days Badge 2026).
+      <ul>
+        <li>🔭 Exploring <strong>Backend Development, Java, and AI-powered applications</strong>.</li>
+        <li>🌱 Currently strengthening my knowledge of <strong>System Design, DBMS, SQL, and Cloud Technologies</strong>.</li>
+        <li>💻 Interested in building <strong>scalable applications, REST APIs, and reliable backend systems</strong>.</li>
+        <li>🌟 Open-Source Contributor at <strong>GirlScript Summer of Code (GSSoC'25)</strong>.</li>
+        <li>🏆 <strong>2nd Rank</strong> at Ten Days of Code (Java), GNU/Linux Users' Group, NIT Durgapur.</li>
+        <li>🥉 <strong>3rd Rank</strong> at Ai-Thon Global Coding Conquest, BITS Pilani.</li>
+        <li>🏅 Participated in ReGen Hackathon 2025, Adobe India Hackathon, NITS Hacks 8.0 and KodeKalesh.</li>
+        <li>📫 Reach me at <a href="mailto:23105021.ece@nitmanipur.ac.in"><strong>23105021.ece@nitmanipur.ac.in</strong></a>.</li>
+        <li>⚡ Solved <strong>518+ LeetCode problems</strong> (Contest Rating: 1,544 · Top 33.12% · 100 Days Badge 2026).</li>
+      </ul>
     </td>
     <td width="30%" valign="top">
       <img src="https://media.giphy.com/media/VbnUQpnihPSIgIXuZv/giphy.gif" alt="3D Octocat" width="100%">
@@ -65,14 +64,7 @@
 
 <br>
 
-<h3 align="left">🤝 Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/vandana-sharma-2baba6205/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="vandana-sharma-linkedin" height="30" width="40" /></a>
-<a href="https://leetcode.com/u/vandana17sh/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="vandana-leetcode" height="30" width="40" /></a>
-<a href="https://www.geeksforgeeks.org/user/striver178/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" alt="vandana-gfg" height="30" width="40" /></a>
-</p>
-
-<h3 align="left">🏆 Achievements & Hackathons:</h3>
+<h2 align="left">🏆 Achievements & Hackathons</h2>
 
 | 🎖️ | Event | Organizer |
 |---|---|---|
@@ -83,55 +75,65 @@
 | 🏅 Participant | NITS Hacks 8.0 | Coding Club, NIT Silchar |
 | 🏅 Participant | KodeKalesh | Kanpur Institute of Technology |
 
-<h3 align="left">🛠️ Languages and Tools:</h3>
+<br>
+
+<h2 align="left">🛠️ Languages and Tools</h2>
 
 <p align="left">
-    <strong>Programming Languages:</strong><br>
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/>
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/>
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="sql" width="40" height="40"/>
-    <br><br>
+  <strong>Programming Languages:</strong><br>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="MySQL" width="40" height="40"/>
+</p>
 
-    <strong>Frontend Development:</strong><br>
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/>
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/>
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/>
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/>
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original-wordmark.svg" alt="tailwind" width="40" height="40"/>
-    <br><br>
+<p align="left">
+  <strong>Frontend Development:</strong><br>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="React" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="Redux" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="HTML5" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="CSS3" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS" width="40" height="40"/>
+</p>
 
-    <strong>Backend Development:</strong><br>
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/>
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/>
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" alt="fastapi" width="40" height="40"/>
-    <br><br>
+<p align="left">
+  <strong>Backend Development:</strong><br>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="Node.js" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="Express" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" alt="FastAPI" width="40" height="40"/>
+</p>
 
-    <strong>Databases:</strong><br>
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/>
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="postgresql" width="40" height="40"/>
-    <br><br>
+<p align="left">
+  <strong>Databases:</strong><br>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="MongoDB" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="40" height="40"/>
+</p>
 
-    <strong>AI & Retrieval:</strong><br>
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>
-    <br><br>
+<p align="left">
+  <strong>AI & Retrieval:</strong><br>
+  <img src="https://img.shields.io/badge/RAG-6E40C9?style=for-the-badge" alt="RAG"/>
+  <img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge" alt="Qdrant"/>
+  <img src="https://img.shields.io/badge/Cohere-39594D?style=for-the-badge" alt="Cohere"/>
+  <img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge" alt="Groq"/>
+</p>
 
-    <strong>Tools & Platforms:</strong><br>
-    <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/>
-    <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/>
-    <img src="https://www.vectorlogo.zone/logos/vercel/vercel-icon.svg" alt="vercel" width="40" height="40"/>
-    <img src="https://www.vectorlogo.zone/logos/netlify/netlify-icon.svg" alt="netlify" width="40" height="40"/>
+<p align="left">
+  <strong>Tools & Platforms:</strong><br>
+  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="40" height="40"/>
+  <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="40" height="40"/>
+  <img src="https://www.vectorlogo.zone/logos/vercel/vercel-icon.svg" alt="Vercel" width="40" height="40"/>
+  <img src="https://www.vectorlogo.zone/logos/netlify/netlify-icon.svg" alt="Netlify" width="40" height="40"/>
 </p>
 
 <br>
 
-<h3 align="center">📊 GitHub Statistics</h3>
+<h2 align="center">📊 GitHub Statistics</h2>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=VandanaSh178&show_icons=true&locale=en&layout=compact&theme=radical" alt="VandanaSh178 Top Languages" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=VandanaSh178&layout=compact&theme=radical" alt="VandanaSh178 Top Languages" />
   &nbsp;
-  <img src="https://github-readme-stats.vercel.app/api?username=VandanaSh178&show_icons=true&locale=en&theme=radical" alt="VandanaSh178 GitHub Stats" />
+  <img src="https://github-stats-extended.vercel.app/api?username=VandanaSh178&show_icons=true&theme=radical" alt="VandanaSh178 GitHub Stats" />
   <br><br>
   <img src="https://streak-stats.demolab.com/?user=VandanaSh178&theme=radical" alt="VandanaSh178 GitHub Streak" />
 </div>
@@ -139,5 +141,15 @@
 <br>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/VandanaSh178/VandanaSh178/output/github-contribution-grid-snake.svg" alt="Snake animation">
+  <img src="https://raw.githubusercontent.com/VandanaSh178/VandanaSh178/output/github-contribution-grid-snake.svg" alt="Contribution snake animation">
 </div>
+
+<br>
+
+<h2 align="left">🤝 Connect with me</h2>
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/vandana-sharma-2baba6205/"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" /></a>
+  <a href="https://leetcode.com/u/vandana17sh/"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="LeetCode" height="30" width="40" /></a>
+  <a href="https://www.geeksforgeeks.org/user/striver178/"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" alt="GeeksforGeeks" height="30" width="40" /></a>
+</p>
