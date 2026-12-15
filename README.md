@@ -6,7 +6,7 @@
         <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=1000&color=00BFFF&width=500&lines=ECE+Student+at+NIT+Manipur;Software+Developer;Java+%7C+Backend+%7C+Full-Stack;AI+%26+RAG+Application+Developer;Open-Source+Contributor+%40+GSSoC'25" alt="Typing SVG" /></a>
       </p>
       <p align="left">
-        Final-year Electronics and Communication Engineering student at NIT Manipur with a strong interest in Software Engineering and Backend Development. I enjoy solving DSA problems and building applications using Java, Python, JavaScript, databases, and modern web technologies.
+        Final-year Electronics and Communication Engineering student at NIT Manipur focused on Software Engineering and Backend Development. I enjoy solving DSA problems and building reliable applications with Java, REST APIs, SQL, databases, and modern web technologies.
       </p>
       <ul>
         <li>🔭 Exploring <strong>Backend Development, Java, and AI-powered applications</strong>.</li>
@@ -17,7 +17,8 @@
         <li>🥉 <strong>3rd Rank</strong> at Ai-Thon Global Coding Conquest, BITS Pilani.</li>
         <li>🏅 Participated in ReGen Hackathon 2025, Adobe India Hackathon, NITS Hacks 8.0 and KodeKalesh.</li>
         <li>📫 Reach me at <a href="mailto:23105021.ece@nitmanipur.ac.in"><strong>23105021.ece@nitmanipur.ac.in</strong></a>.</li>
-        <li>⚡ Solved <strong>518+ LeetCode problems</strong> (Contest Rating: 1,544 · Top 33.12% · 100 Days Badge 2026).</li>
+        <li>🧩 Practising Data Structures and Algorithms consistently on LeetCode.</li>
+        <li>🌐 <a href="https://portfolio-ten-rho-96.vercel.app/">Portfolio</a> · <a href="https://github.com/VandanaSh178">GitHub</a> · <a href="https://www.linkedin.com/in/vandana-sharma-2baba6205/">LinkedIn</a>.</li>
       </ul>
     </td>
     <td width="30%" valign="top">
